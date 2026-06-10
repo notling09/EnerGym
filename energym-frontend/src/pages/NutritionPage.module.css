@@ -1,0 +1,388 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.82fr);
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.eyebrow,
+.metaLabel {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.metaLabel {
+  color: var(--text-muted);
+}
+
+.heroSubtitle {
+  max-width: 58ch;
+  margin-bottom: 0;
+}
+
+.heroCard,
+.controlCard,
+.macroCard,
+.planCard,
+.sliderCard,
+.tipCard,
+.goalButton,
+.activityButton,
+.mealCard,
+.tipItem,
+.quickStat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.heroCard {
+  padding: 1.3rem;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(circle at top left, var(--page-glow-a), transparent 30%),
+    var(--surface);
+}
+
+.heroCard strong,
+.macroCard strong {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.heroCard p,
+.macroCard p,
+.goalButton span,
+.tipItem p,
+.quickStat span,
+.emptyState {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.controlSection,
+.macroGrid,
+.contentGrid {
+  margin-top: 1rem;
+}
+
+.controlHeader,
+.sectionHeader,
+.mealHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.sectionHeader h2,
+.controlHeader h2 {
+  font-size: 1.3rem;
+  line-height: 1.15;
+}
+
+.controlGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.field span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.field input {
+  width: 100%;
+  padding: 1rem 1rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.field input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.goalSelector,
+.sideColumn,
+.tipList,
+.quickStats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.goalButton,
+.activityButton {
+  padding: 1rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 88%, transparent), transparent),
+    var(--surface-soft);
+  color: var(--text);
+  text-align: left;
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+}
+
+.goalButton:hover,
+.activityButton:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+
+.goalButtonActive,
+.activityButtonActive {
+  border-color: transparent;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 92%, transparent), transparent),
+    color-mix(in srgb, var(--accent-soft) 66%, var(--surface) 34%);
+  box-shadow: 0 0 0 1px var(--accent-soft), 0 18px 34px var(--shadow-soft);
+}
+
+.goalButton strong,
+.activityButton strong,
+.mealCard strong {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.activityRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.macroGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.macroCard {
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 56%, transparent), transparent 28%),
+    var(--surface);
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.82fr);
+  gap: 1rem;
+}
+
+.mealGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.mealCard,
+.tipItem,
+.quickStat {
+  padding: 1rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 88%, transparent), transparent),
+    var(--surface-soft);
+}
+
+.mealVisual {
+  position: relative;
+  height: 148px;
+  margin: -1rem -1rem 0;
+  overflow: hidden;
+  border-radius: 20px 20px 16px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.mealImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mealTimingPill {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(7, 11, 20, 0.72);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(12px);
+}
+
+.mealHeader span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.mealMacros,
+.foodTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.mealMacros span,
+.foodTag,
+.tipBadge {
+  padding: 0.36rem 0.64rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.foodTag {
+  color: var(--text-dim);
+}
+
+.tipBadge {
+  width: fit-content;
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+  text-transform: capitalize;
+}
+
+.quickStat strong {
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.sliderShell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.sliderImageWrap {
+  position: relative;
+  min-height: 280px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+}
+
+.sliderImage {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.sliderOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1rem;
+  background: linear-gradient(180deg, transparent, rgba(7, 11, 20, 0.88));
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.sliderOverlay strong {
+  font-size: 1rem;
+}
+
+.sliderOverlay span {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.82rem;
+}
+
+.sliderControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.sliderButton {
+  padding: 0.72rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.sliderDots {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.sliderDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--text-muted) 30%, transparent);
+}
+
+.sliderDotActive {
+  width: 28px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.emptyState {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 20px;
+  border: 1px dashed var(--border);
+  background: var(--surface-soft);
+  padding: 1rem;
+}
+
+@media (max-width: 1100px) {
+  .hero,
+  .contentGrid,
+  .macroGrid,
+  .mealGrid,
+  .activityRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .controlGrid {
+    grid-template-columns: 1fr;
+  }
+}

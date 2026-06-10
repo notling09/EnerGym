@@ -1,0 +1,423 @@
+.hero {
+  display: block;
+  margin-bottom: 1.5rem;
+  padding: 1.7rem 1.8rem;
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at top left, var(--page-glow-a), transparent 28%),
+    radial-gradient(circle at bottom right, var(--page-glow-b), transparent 30%),
+    var(--surface);
+}
+
+.heroCopy {
+  max-width: 58ch;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.heroSubtitle {
+  margin-bottom: 0;
+}
+
+.focusLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.82fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.videoCard,
+.modelCard,
+.muscleCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.videoCard {
+  background:
+    radial-gradient(circle at top left, var(--page-glow-a), transparent 28%),
+    var(--surface);
+}
+
+.videoHeader,
+.modelHeader,
+.libraryHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.videoTitle,
+.modelTitle,
+.libraryTitle,
+.muscleTitle {
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.videoSubtitle,
+.librarySubtitle,
+.muscleSummary {
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.focusBadges,
+.exerciseBadges,
+.muscleChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.focusBadge,
+.exerciseBadges span,
+.muscleChip {
+  padding: 0.45rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.muscleChip {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.16);
+  color: #ef4444;
+}
+
+.videoFrameShell {
+  border-radius: 28px;
+  overflow: hidden;
+  background: #030712;
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 50px var(--shadow-strong);
+}
+
+.videoFrame {
+  width: 100%;
+  min-height: 540px;
+  aspect-ratio: 16 / 10;
+  border: 0;
+  display: block;
+}
+
+.playerActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.externalVideoLink {
+  text-decoration: none;
+}
+
+.videoInfoGrid,
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+}
+
+.infoCard,
+.metaCard,
+.stepsCard {
+  padding: 1rem 1.05rem;
+  border-radius: 22px;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 86%, transparent), transparent),
+    var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.stepsCard {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 1rem;
+}
+
+.metaLabel {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.infoCard strong,
+.metaCard strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.infoCard p,
+.coaching {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.stepsList {
+  display: grid;
+  gap: 0.55rem;
+  padding-left: 1.1rem;
+  color: var(--text);
+}
+
+.stepsList li {
+  line-height: 1.6;
+}
+
+.videoEmpty,
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  background: var(--surface-soft);
+}
+
+.supportColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.viewSwitch {
+  display: inline-flex;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.viewButton,
+.filterButton,
+.zoneButton,
+.exerciseCard {
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    background var(--transition),
+    color var(--transition),
+    box-shadow var(--transition);
+}
+
+.viewButton {
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.activeView {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 12px 22px var(--shadow-soft);
+}
+
+.filterBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.quickVideoButton {
+  width: 100%;
+}
+
+.filterGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.filterButton {
+  padding: 0.5rem 0.82rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.filterButtonActive {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+}
+
+.zoneList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.zoneButton {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  text-align: left;
+  font-weight: 600;
+}
+
+.zoneButton:hover,
+.exerciseCard:hover,
+.filterButton:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+
+.zoneButtonActive {
+  background: var(--accent-soft);
+  border-color: transparent;
+}
+
+.zoneDot {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+}
+
+.librarySection {
+  margin-top: 1.35rem;
+}
+
+.exerciseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.exerciseCard {
+  padding: 1rem;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 58%, transparent), transparent 26%),
+    var(--surface);
+  color: var(--text);
+  text-align: left;
+}
+
+.exerciseCardActive {
+  border-color: transparent;
+  box-shadow: 0 0 0 1px var(--accent-soft), 0 20px 40px var(--shadow-soft);
+}
+
+.exercisePreview {
+  position: relative;
+  min-height: 180px;
+  margin-bottom: 0.95rem;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.previewBadge {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.9rem;
+  padding: 0.42rem 0.68rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.exerciseCardTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.exerciseCardTop h3 {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.exerciseCardTop p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.points {
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.exerciseFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 0.85rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 1100px) {
+  .focusLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .videoHeader,
+  .modelHeader,
+  .libraryHeader,
+  .stepsCard,
+  .videoInfoGrid,
+  .metaGrid,
+  .exerciseGrid,
+  .zoneList {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .videoFrame {
+    min-height: 420px;
+  }
+  .playerActions {
+    flex-direction: column;
+  }
+
+  .exerciseFooter {
+    flex-direction: column;
+  }
+}

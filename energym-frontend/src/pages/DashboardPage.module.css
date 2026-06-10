@@ -1,0 +1,477 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.82fr);
+  gap: 1rem;
+}
+
+.eyebrow,
+.metaLabel {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.metaLabel {
+  color: var(--text-muted);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.focusCard,
+.mainCard,
+.sideCard,
+.statCard,
+.historyRow,
+.quickLink {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.focusCard {
+  padding: 1.4rem;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(circle at top left, var(--page-glow-a), transparent 30%),
+    radial-gradient(circle at bottom right, var(--page-glow-b), transparent 36%),
+    var(--surface);
+}
+
+.focusTop strong,
+.cardHeader h2 {
+  font-size: 1.2rem;
+  line-height: 1.15;
+}
+
+.historyRow p,
+.emptyState {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.progressStack,
+.historyList,
+.quickList,
+.mainStack,
+.sideStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.progressRow,
+.historyRow,
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  font-weight: 700;
+}
+
+.track {
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-strong);
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+}
+
+.statsStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.statCard {
+  align-items: flex-start;
+}
+
+.statCard strong {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  line-height: 1;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.82fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.historyRow,
+.quickLink {
+  padding: 1rem;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 88%, transparent), transparent),
+    var(--surface-soft);
+}
+
+.historyRow {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.historyRow strong,
+.quickLink strong {
+  display: block;
+  margin-bottom: 0.18rem;
+}
+
+.historyRow span {
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.quickLink {
+  text-decoration: none;
+  color: var(--text);
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.quickLink:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  box-shadow: 0 18px 34px var(--shadow-soft);
+}
+
+.emptyState {
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 22px;
+  border: 1px dashed var(--border);
+  background: var(--surface-soft);
+}
+
+.wheelCard,
+.rewardCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.wheelLayout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+}
+
+.wheelWrap {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 0 auto;
+}
+
+.wheelSvgWrap {
+  width: 100%;
+  height: 100%;
+  transition: transform 1.55s cubic-bezier(0.16, 0.78, 0.18, 1);
+  filter: drop-shadow(0 28px 42px var(--shadow-soft));
+}
+
+.wheelSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.wheelPointer {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 28px solid #ffffff;
+  transform: translateX(-50%);
+  z-index: 2;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.28));
+}
+
+.wheelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.wheelPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.wheelPill {
+  padding: 0.42rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.wheelLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.42rem 0.66rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.wheelText,
+.wheelResult {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.wheelResult strong {
+  color: var(--text);
+}
+
+.rewardHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.rewardHeader h2 {
+  font-size: 1.2rem;
+  line-height: 1.15;
+}
+
+.rewardBalance {
+  min-width: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.18rem;
+}
+
+.rewardBalance span,
+.rewardSummary span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.rewardBalance strong {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.shopStatus {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+}
+
+.shopStatusCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.shopStatusCopy strong {
+  font-size: 0.98rem;
+}
+
+.shopStatusCopy p {
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.rewardSummaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.rewardSummaryTile {
+  padding: 0.95rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rewardSummaryTile span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.rewardSummaryTile strong {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.rewardList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.rewardItem {
+  padding: 1rem;
+  border-radius: 22px;
+  border: 1px solid color-mix(in srgb, var(--reward-accent) 32%, var(--border));
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--reward-accent) 16%, transparent), transparent),
+    var(--surface-soft);
+}
+
+.rewardMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rewardMeta strong {
+  font-size: 1rem;
+}
+
+.rewardMeta p {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.rewardTag {
+  width: fit-content;
+  padding: 0.4rem 0.66rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--reward-accent) 18%, transparent);
+  color: var(--reward-accent);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.rewardFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 0.9rem;
+}
+
+.rewardCost {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--text);
+}
+
+.rewardOwned,
+.rewardLocked {
+  padding: 0.42rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.rewardOwned {
+  background: color-mix(in srgb, var(--green) 18%, transparent);
+  color: #d1fae5;
+  border: 1px solid rgba(34, 197, 94, 0.22);
+}
+
+.rewardLocked {
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.rewardSummary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.2rem;
+}
+
+@media (max-width: 1100px) {
+  .hero,
+  .contentGrid,
+  .statsStrip,
+  .wheelLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .historyRow,
+  .progressHeader,
+  .heroActions,
+  .rewardHeader,
+  .rewardFooter,
+  .rewardSummary,
+  .wheelPills {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rewardSummaryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .wheelWrap {
+    width: 240px;
+    height: 240px;
+  }
+}

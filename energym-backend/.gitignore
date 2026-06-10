@@ -1,0 +1,5 @@
+node_modules/
+.env
+energym.db
+energym.db-shm
+energym.db-wal
