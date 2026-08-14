@@ -2,6 +2,8 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const os = require("os");
+const fs = require("fs");
+const path = require("path");
 const { initDatabase } = require("./database");
 
 // Routes
@@ -34,6 +36,22 @@ app.use("/api/extras",    extrasRoutes);
 app.get("/api/health", (_req, res) => {
   res.json({ status: "ok", message: "EnerGym Backend läuft! 💪" });
 });
+
+// ── Frontend ausliefern (Production) ───────────────────
+// Auf Render laufen Frontend und Backend im selben Service,
+// darum liefert Express das gebaute React-Frontend gleich mit.
+// Lokal existiert dist/ meist nicht – dann wird das übersprungen.
+const distPath = path.join(__dirname, "../../energym-frontend/dist");
+
+if (fs.existsSync(distPath)) {
+  app.use(express.static(distPath));
+
+  // Alle nicht-API-Routen an React Router weitergeben (SPA-Fallback)
+  app.get("*", (req, res, next) => {
+    if (req.path.startsWith("/api")) return next();
+    res.sendFile(path.join(distPath, "index.html"));
+  });
+}
 
 // ── 404 Handler ────────────────────────────────────────
 app.use((_req, res) => {

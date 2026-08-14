@@ -1,0 +1,13 @@
+{
+  "name": "energym",
+  "version": "1.0.0",
+  "description": "EnerGym Fitness App – Frontend + Backend",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "build": "npm install --include=dev --prefix energym-frontend && npm run build --prefix energym-frontend && npm install --prefix energym-backend",
+    "start": "node energym-backend/src/index.js"
+  }
+}
